@@ -24,7 +24,7 @@ jobs:
 
       - name: Extract & Build APK
         run: |
-          unzip -o PDFStudioPro_Final.zip
+          unzip -o *.zip
           cd PDFStudioPro
           gradle testDebugUnitTest assembleDebug
 
